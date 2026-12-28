@@ -1,31 +1,19 @@
 ### Hi, I'm Nadia Jasmine Aulia 👋
 
-Informatics undergraduate at **UPN "Veteran" Jakarta** focused on building scalable **Backend & Full-Stack** web applications with **TypeScript, Node.js, Bun, Next.js, and PostgreSQL**. Currently open to **Backend, Full-Stack, or Software Engineering Internship** opportunities.
+Informatics undergraduate at Universitas Pembangunan Nasional "Veteran" Jakarta focused on building reliable backend APIs and full-stack web applications. Currently open to **Backend, Full-Stack, and Software Engineering Internship** opportunities.
 
----
+#### Core Tech Stack
+- **Backend & Web:** TypeScript, Node.js, Bun, Next.js, Hono, REST APIs
+- **Database & ORM:** PostgreSQL, Prisma, Drizzle ORM, Supabase
+- **Other:** C# (Unity), Kotlin, Zod, Vitest, Git
 
-#### 🚀 Featured Engineering Projects
+#### Selected Projects
 
-| Project | Role & Stack | Technical Highlights |
-| :--- | :--- | :--- |
-| **[BESKABEAN-POS](https://github.com/A26-CS229/BESKABEAN-POS)** · [Demo](https://beskabean-pos-alpha.vercel.app) | Full-Stack (Backend Focus) · Next.js 16, TypeScript, Prisma 7, PostgreSQL, Gemini API | Built 29 REST APIs with atomic Auto-BOM stock deduction (`SELECT ... FOR UPDATE`), 3-role HMAC-SHA256 RBAC, Vitest suites, and a read-only Gemini chatbot (**96/100** Capstone score, Asah 2026). |
-| **SIERA** *(Private Repo)* | Backend Developer · TypeScript, Hono, Bun, PostgreSQL, Drizzle ORM | Architected multi-role backend modules (K3, PPM, Fundraising) for **+4,500 users**; cut frontend/QA revision loads by **up to 73%** via API contract standardization. |
-| **FIKES UPNVJ** *(Private Repo)* | Backend Developer · TypeScript, Convex, Bun | Engineered unit-hierarchy KPI (PK-IKU) & E-Complaint backend APIs with batch assignment, RBAC, audit logging, and **100% integration test pass rate**. |
-| **[Kasandra Backend](https://github.com/KasandraApp/backend-kasandra)** · [Demo](https://backend-kasandra.vercel.app) | Backend Developer · TypeScript, Bun, Drizzle ORM, PostgreSQL, Docker, OpenAPI | Built MVP REST APIs with OpenAPI/Swagger documentation, Vitest test suites, and Dockerized deployment on Vercel. |
-| **CogniJob** *(Private Repo)* | Backend Developer · TypeScript, Express.js, Supabase, Drizzle ORM | Designed clean-architecture RESTful backend for an anonymous job search platform with **87% feature implementation score** across security, DB design, and API performance. |
-| **[The Last Report](https://github.com/nadnadmine/The-Last-Report)** | Game Developer · Unity 2D, C#, Git LFS | Engineered branching narrative, trust mechanics, and multi-ending progression systems in C# for a 2D historical mystery visual novel. |
+| Project | Overview | Stack | Access |
+| :--- | :--- | :--- | :--- |
+| **BESKABEAN-POS** | Integrated POS, atomic Auto-BOM inventory, RBAC, and AI demand forecasting system with 29 REST API endpoints. | Next.js, TypeScript, Prisma, PostgreSQL | [Live Demo](https://beskabean-pos-alpha.vercel.app) |
+| **SIERA (UPNVJ)** | Backend API for campus orientation platform serving 4,500+ multi-role users across K3, PPM, and Fundraising modules (12 merged PRs). | TypeScript, Hono, Bun, Drizzle ORM, PostgreSQL | *Private (Internal)* |
+| **The Last Report** | Narrative investigation game featuring modular dialogue flow and trust-based branching endings. | C#, Unity | [Live Demo](https://nadnadmine.itch.io/the-last-report-1)  |
 
----
-
-#### 🛠️ Tech Stack
-
-- **Languages:** TypeScript, JavaScript, SQL (PostgreSQL, MySQL, SQLite), Kotlin, Dart, C#
-- **Backend & Full-Stack:** Node.js, Bun, Hono, Express.js, Next.js, Convex, Prisma, Drizzle ORM, Supabase, REST APIs
-- **Testing, Cloud & Tools:** Vitest, Postman, OpenAPI/Swagger, Docker, Git/GitHub, Vercel, Google Cloud
-
----
-
-#### 📫 Connect
-
-[[https://img.shields.io/badge/LinkedIn-nadjsmne-0A66C2?style=flat&logo=linkedin]](https://www.linkedin.com/in/nadjsmne/)
-[[https://img.shields.io/badge/Email-nadjasmineia%40gmail.com-EA4335?style=flat&logo=gmail]](mailto:nadjasmineia@gmail.com)
+#### Let's Connect
+Interested in collaborating or discussing internship opportunities? Reach out to me on **[LinkedIn](https://linkedin.com/in/nadjsmne)**.
